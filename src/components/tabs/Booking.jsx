@@ -286,18 +286,6 @@ export default function Booking() {
     } else {
       run(b.id, async () => must(await supabase.from('bookings').update({ status: next }).eq('id', b.id)))
     }
-    const { error } = form.id
-      ? await supabase.from('bookings').update(values).eq('id', form.id)
-      : await supabase.from('bookings').insert({ ...values, store_id: storeId, status: 'заплановано' })
-    setSaving(false)
-    if (error) {
-      alert('Не вдалося зберегти запис. ' + errorText(error))
-      return
-    }
-    setForm(null)
-    // Одразу показуємо той день, на який записали
-    if (values.booking_date !== date) setDate(values.booking_date)
-    else load()
   }
 
   const handleDelete = (row) => {
