@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Plus, Trash2, Wallet2, ChevronLeft, ChevronRight } from 'lucide-react'
 import { supabase } from '../../lib/supabaseClient'
+import { todayISO } from '../../lib/dates'
 import { useAuth } from '../../context/AuthContext'
 import { EXPENSE_CATEGORIES } from '../../lib/services'
 import { PERIODS, getPeriodRange } from '../../lib/period'
@@ -9,7 +10,6 @@ import {
   Loading, EmptyState, Badge, PeriodSelector,
 } from '../ui'
 
-const todayISO = () => new Date().toISOString().slice(0, 10)
 
 const FUNDING_SOURCES = ['Каса мийки', 'Особисті кошти власника']
 

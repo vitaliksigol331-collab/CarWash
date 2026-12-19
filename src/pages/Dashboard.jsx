@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Menu } from 'lucide-react'
 import Sidebar, { TABS } from '../components/Sidebar'
 import Overview from '../components/tabs/Overview'
-import WorkDay from '../components/tabs/WorkDay'
 import Employees from '../components/tabs/Employees'
 import Expenses from '../components/tabs/Expenses'
 import Cashbox from '../components/tabs/Cashbox'
@@ -12,7 +11,6 @@ import Booking from '../components/tabs/Booking'
 
 const VIEWS = {
   overview: Overview,
-  workday: WorkDay,
   employees: Employees,
   expenses: Expenses,
   cashbox: Cashbox,

@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Wallet, Trash2, ArrowDownCircle, ArrowUpCircle, Settings2 } from 'lucide-react'
 import { supabase } from '../../lib/supabaseClient'
+import { todayISO } from '../../lib/dates'
 import { useAuth } from '../../context/AuthContext'
 import {
   PageHeader, Card, StatCard, Button, Input, Select, Textarea, Modal, Loading, EmptyState, Badge,
 } from '../ui'
 
-const todayISO = () => new Date().toISOString().slice(0, 10)
 
 const TX_TYPES = ['Зняття', 'Внесення', 'Коригування']
 

@@ -4,11 +4,11 @@ import {
 } from 'recharts'
 import { Wallet, TrendingUp, PackageX, Target, ChevronLeft, ChevronRight } from 'lucide-react'
 import { supabase } from '../../lib/supabaseClient'
+import { todayISO } from '../../lib/dates'
 import { useAuth } from '../../context/AuthContext'
 import { PERIODS, getPeriodRange } from '../../lib/period'
 import { PageHeader, StatCard, Card, Button, Input, Modal, Loading, EmptyState, PeriodSelector } from '../ui'
 
-const todayISO = () => new Date().toISOString().slice(0, 10)
 
 export default function Overview({ onNavigate }) {
   const { storeId } = useAuth()

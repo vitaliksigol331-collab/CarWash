@@ -1,6 +1,5 @@
 import {
   LayoutDashboard,
-  Sun,
   Boxes,
   Users,
   UserCog,
@@ -14,7 +13,6 @@ import { useAuth } from '../context/AuthContext'
 
 export const TABS = [
   { key: 'overview', label: 'Огляд', icon: LayoutDashboard },
-  { key: 'workday', label: 'Робочий день', icon: Sun },
   { key: 'employees', label: 'Працівники', icon: UserCog },
   { key: 'expenses', label: 'Витрати', icon: Wallet2 },
   { key: 'cashbox', label: 'Каса', icon: Wallet },

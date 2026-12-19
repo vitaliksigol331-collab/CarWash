@@ -1,3 +1,5 @@
+import { toISO } from './dates'
+
 export const PERIODS = [
   { key: 'day', label: 'День' },
   { key: 'week', label: 'Тиждень' },
@@ -14,11 +16,7 @@ export function periodStartDate(periodKey) {
   if (!days) return null
   const d = new Date()
   d.setDate(d.getDate() - (days - 1))
-  return d.toISOString().slice(0, 10)
-}
-
-function toISO(date) {
-  return date.toISOString().slice(0, 10)
+  return toISO(d)
 }
 
 function startOfWeek(date) {
